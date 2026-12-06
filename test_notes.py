@@ -5,7 +5,6 @@ from notes import add_note, delete_note, search_notes
 
 def test_add_note_assigns_incrementing_ids():
     notes = []
-    x=""
     assert add_note(notes, "buy milk") == 1
     assert add_note(notes, "call the dentist") == 2
     assert notes[1]["text"] == "call the dentist"
