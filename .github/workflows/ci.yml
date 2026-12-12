@@ -1,4 +1,4 @@
-name: CI Pipeline
+name: ci
 on: [push, pull_request]
 jobs:
     ci:
@@ -7,7 +7,7 @@ jobs:
             - name: Checkout code
               uses: actions/checkout@v4
             - name: Setup Python
-              uses: actions/setup-python@v5
+              uses: actions/setup-pytho@v4
               with:
                 python-version: '3.12'
                 cache: pip
